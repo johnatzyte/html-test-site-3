@@ -1,0 +1,893 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000256",
+    "sku": "AP-M-PROSHELL-BLK",
+    "name": "Alpine Peak Apex Pro Hardshell",
+    "description": "Men's 3-Layer Gore-Tex Pro shell. Fully waterproof, helmet-compatible hood, and Cohaesive cord-lock system. Built for extreme mountaineering.",
+    "price": 749.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 30,
+    "brand": "Alpine Peak",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.48,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 40.0,
+      "width": 30.0,
+      "height": 7.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "jacket",
+      "hardshell",
+      "gore-tex",
+      "mens",
+      "mountaineering",
+      "pro"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 112,
+    "gtin": "0009988776866"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000257",
+    "sku": "AP-W-PROSHELL-RED",
+    "name": "Alpine Peak Apex Pro Hardshell (Womens)",
+    "description": "Women's 3L Gore-Tex Pro shell with a tailored alpine fit. Uncompromising protection against wind, snow, and ice.",
+    "price": 749.0,
+    "currency": "USD",
+    "salePrice": 699.0,
+    "inStock": true,
+    "stockQuantity": 25,
+    "brand": "Alpine Peak",
+    "category": "Womens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.44,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 40.0,
+      "width": 30.0,
+      "height": 7.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "jacket",
+      "hardshell",
+      "gore-tex",
+      "womens",
+      "mountaineering",
+      "pro"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 88,
+    "gtin": "0009988776867"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000258",
+    "sku": "GF-M-EXPARKA-BLU",
+    "name": "GlacierForm Magma Expedition Parka",
+    "description": "Men's expedition parka with 850-fill hydrophobic goose down. Pertex Quantum Pro shell. Box-baffle construction.",
+    "price": 995.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 15,
+    "brand": "GlacierForm",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.2,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 50.0,
+      "width": 40.0,
+      "height": 15.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "jacket",
+      "down",
+      "parka",
+      "mens",
+      "expedition",
+      "800-fill"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 45,
+    "gtin": "0009988776868"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000259",
+    "sku": "GF-W-EXPARKA-BLU",
+    "name": "GlacierForm Magma Expedition Parka (Womens)",
+    "description": "Women's 850-fill hydrophobic goose down parka. Contoured fit for maximum thermal efficiency on 8000m peaks.",
+    "price": 995.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 18,
+    "brand": "GlacierForm",
+    "category": "Womens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 50.0,
+      "width": 40.0,
+      "height": 15.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "jacket",
+      "down",
+      "parka",
+      "womens",
+      "expedition",
+      "800-fill"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 32,
+    "gtin": "0009988776869"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000260",
+    "sku": "TE-M-BOOT-TITAN",
+    "name": "Terra Elite Titan Pro GTX Boot",
+    "description": "Men's full-grain Italian leather backpacking boot. Gore-Tex lined with a Vibram MegaGrip sole. Built to last decades.",
+    "price": 420.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 60,
+    "brand": "Terra Elite",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.6,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 35.0,
+      "width": 25.0,
+      "height": 15.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "boots",
+      "hiking",
+      "backpacking",
+      "leather",
+      "gore-tex",
+      "mens"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 130,
+    "gtin": "0009988776870"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000261",
+    "sku": "TE-W-BOOT-TITAN",
+    "name": "Terra Elite Titan Pro GTX Boot (Womens)",
+    "description": "Women's Italian leather backpacking boot. Built on a women's-specific last for perfect fit. Gore-Tex and Vibram.",
+    "price": 420.0,
+    "currency": "USD",
+    "salePrice": 399.0,
+    "inStock": true,
+    "stockQuantity": 55,
+    "brand": "Terra Elite",
+    "category": "Womens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.4,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 33.0,
+      "width": 24.0,
+      "height": 14.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "boots",
+      "hiking",
+      "backpacking",
+      "leather",
+      "gore-tex",
+      "womens"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 95,
+    "gtin": "0009988776871"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000262",
+    "sku": "BOR-M-MERINO-250",
+    "name": "Borealis Merino 250 Base Layer",
+    "description": "Men's 250g 100% Merino wool crew. The ultimate odor-resistant, thermally-regulating layer for ski or alpine.",
+    "price": 125.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 200,
+    "brand": "Borealis",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.28,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 20.0,
+      "height": 4.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "baselayer",
+      "merino",
+      "wool",
+      "mens",
+      "skiing"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 315,
+    "gtin": "0009988776872"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000263",
+    "sku": "BOR-W-MERINO-250",
+    "name": "Borealis Merino 250 Base Layer (Womens)",
+    "description": "Women's 250g 100% Merino wool crew. Form-fitting athletic cut for warmth without bulk.",
+    "price": 125.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 210,
+    "brand": "Borealis",
+    "category": "Womens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.25,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 20.0,
+      "height": 4.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "baselayer",
+      "merino",
+      "wool",
+      "womens",
+      "skiing"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 280,
+    "gtin": "0009988776873"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000264",
+    "sku": "ASC-M-PACK-DYN65",
+    "name": "Ascentia Alpine 65L Dyneema Pack",
+    "description": "Men's 65L alpine pack constructed from waterproof Dyneema composite fabric. Ultralight (950g) and incredibly durable.",
+    "price": 620.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 22,
+    "brand": "Ascentia",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.95,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 70.0,
+      "width": 35.0,
+      "height": 25.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "backpack",
+      "pack",
+      "dyneema",
+      "ultralight",
+      "mens",
+      "alpine"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 40,
+    "gtin": "0009988776874"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000265",
+    "sku": "ASC-W-PACK-DYN65",
+    "name": "Ascentia Alpine 65L Dyneema Pack (Womens)",
+    "description": "Women's 65L Dyneema pack. Features S-curve shoulder straps and a shorter torso length for a perfect fit.",
+    "price": 620.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 20,
+    "brand": "Ascentia",
+    "category": "Womens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.92,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 65.0,
+      "width": 35.0,
+      "height": 25.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "backpack",
+      "pack",
+      "dyneema",
+      "ultralight",
+      "womens",
+      "alpine"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 31,
+    "gtin": "0009988776875"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000266",
+    "sku": "AP-M-SOFTSHELL-GRY",
+    "name": "Alpine Peak Gamma Softshell Hoody",
+    "description": "Men's ultimate 4-way stretch softshell. Schoeller fabric, DWR finish. Breathes on the uphill, blocks wind on the ridge.",
+    "price": 350.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 70,
+    "brand": "Alpine Peak",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.52,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 38.0,
+      "width": 28.0,
+      "height": 6.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "jacket",
+      "softshell",
+      "mens",
+      "climbing",
+      "schoeller"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 180,
+    "gtin": "0009988776876"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000267",
+    "sku": "AP-W-SOFTSHELL-TEAL",
+    "name": "Alpine Peak Gamma Softshell Hoody (Womens)",
+    "description": "Women's 4-way stretch softshell. Articulated patterning for total freedom of movement.",
+    "price": 350.0,
+    "currency": "USD",
+    "salePrice": 320.0,
+    "inStock": true,
+    "stockQuantity": 65,
+    "brand": "Alpine Peak",
+    "category": "Womens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.49,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 38.0,
+      "width": 28.0,
+      "height": 6.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "jacket",
+      "softshell",
+      "womens",
+      "climbing",
+      "schoeller"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 142,
+    "gtin": "0009988776877"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000268",
+    "sku": "GF-M-MITT-SUMMIT",
+    "name": "GlacierForm Summit 8000 Mitts",
+    "description": "Men's 800-fill down mittens with Gore-Tex insert and Pittards leather palm. For high-altitude expeditions.",
+    "price": 325.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 40,
+    "brand": "GlacierForm",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.45,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 15.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "mittens",
+      "gloves",
+      "mens",
+      "expedition",
+      "800-fill",
+      "gore-tex"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 66,
+    "gtin": "0009988776878"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000269",
+    "sku": "GF-W-MITT-SUMMIT",
+    "name": "GlacierForm Summit 8000 Mitts (Womens)",
+    "description": "Women's specific 800-fill down mittens. Sized for a woman's hand, offering maximum warmth for expeditions.",
+    "price": 325.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 38,
+    "brand": "GlacierForm",
+    "category": "Womens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.42,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 28.0,
+      "width": 14.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "mittens",
+      "gloves",
+      "womens",
+      "expedition",
+      "800-fill",
+      "gore-tex"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 41,
+    "gtin": "0009988776879"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000270",
+    "sku": "BOR-M-PANT-TREK",
+    "name": "Borealis Trekker Tech Pant",
+    "description": "Men's technical hiking pant. 4-way stretch woven nylon, DWR finish, and gusseted crotch. Articulated knees.",
+    "price": 220.0,
+    "currency": "USD",
+    "salePrice": 199.0,
+    "inStock": true,
+    "stockQuantity": 130,
+    "brand": "Borealis",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.38,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 35.0,
+      "width": 25.0,
+      "height": 5.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "pants",
+      "hiking",
+      "mens",
+      "stretch",
+      "technical"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 215,
+    "gtin": "0009988776880"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000271",
+    "sku": "BOR-W-PANT-TREK",
+    "name": "Borealis Trekker Tech Pant (Womens)",
+    "description": "Women's technical hiking pant. 4-way stretch, DWR finish, and a comfortable, flattering yoga-style waistband.",
+    "price": 220.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 140,
+    "brand": "Borealis",
+    "category": "Womens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.35,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 35.0,
+      "width": 25.0,
+      "height": 5.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "pants",
+      "hiking",
+      "womens",
+      "stretch",
+      "technical"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 198,
+    "gtin": "0009988776881"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000272",
+    "sku": "TE-M-MNTBOOT-A3",
+    "name": "Terra Elite A3 Alpine Boot",
+    "description": "Men's lightweight technical alpine boot. Crampon-compatible. Ideal for summer ascents in the Alps.",
+    "price": 550.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 35,
+    "brand": "Terra Elite",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.7,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 36.0,
+      "width": 26.0,
+      "height": 16.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "boots",
+      "mountaineering",
+      "mens",
+      "alpine",
+      "crampon"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 63,
+    "gtin": "0009988776882"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000273",
+    "sku": "TE-W-MNTBOOT-A3",
+    "name": "Terra Elite A3 Alpine Boot (Womens)",
+    "description": "Women's lightweight technical alpine boot. Lower-volume fit, crampon-compatible. For technical ascents.",
+    "price": 550.0,
+    "currency": "USD",
+    "salePrice": 520.0,
+    "inStock": true,
+    "stockQuantity": 30,
+    "brand": "Terra Elite",
+    "category": "Womens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 34.0,
+      "width": 25.0,
+      "height": 15.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "boots",
+      "mountaineering",
+      "womens",
+      "alpine",
+      "crampon"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 49,
+    "gtin": "0009988776883"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000274",
+    "sku": "ASC-M-FLEECE-ION",
+    "name": "Ascentia Ion Grid Fleece",
+    "description": "Men's Polartec Power Grid fleece. Technical midlayer for active use. Wicking and highly breathable.",
+    "price": 170.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 110,
+    "brand": "Ascentia",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.32,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 20.0,
+      "height": 5.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "fleece",
+      "midlayer",
+      "mens",
+      "polartec",
+      "climbing"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 155,
+    "gtin": "0009988776884"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000275",
+    "sku": "ASC-W-FLEECE-ION",
+    "name": "Ascentia Ion Grid Fleece (Womens)",
+    "description": "Women's Polartec Power Grid fleece. Scuba hood and thumb loops. The perfect active midlayer.",
+    "price": 170.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "Ascentia",
+    "category": "Womens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.29,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 20.0,
+      "height": 5.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "fleece",
+      "midlayer",
+      "womens",
+      "polartec",
+      "climbing"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 122,
+    "gtin": "0009988776885"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000276",
+    "sku": "BOR-M-LW-PARKA-BLK",
+    "name": "Borealis Urbanite Parka",
+    "description": "Men's waterproof Gore-Tex parka with 750-fill down. Merges mountain tech with city style. Magnetic closures.",
+    "price": 899.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 42,
+    "brand": "Borealis",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.4,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 55.0,
+      "width": 40.0,
+      "height": 10.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "jacket",
+      "parka",
+      "mens",
+      "urban",
+      "lifestyle",
+      "gore-tex",
+      "down"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 98,
+    "gtin": "0009988776886"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000277",
+    "sku": "BOR-W-LW-PARKA-WHT",
+    "name": "Borealis Urbanite Parka (Womens)",
+    "description": "Women's long-cut waterproof Gore-Tex parka. 750-fill down and a slim, elegant silhouette.",
+    "price": 899.0,
+    "currency": "USD",
+    "salePrice": 799.0,
+    "inStock": true,
+    "stockQuantity": 38,
+    "brand": "Borealis",
+    "category": "Womens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.3,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 55.0,
+      "width": 40.0,
+      "height": 10.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "jacket",
+      "parka",
+      "womens",
+      "urban",
+      "lifestyle",
+      "gore-tex",
+      "down"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 76,
+    "gtin": "0009988776887"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000278",
+    "sku": "AP-M-HYBRID-VEST",
+    "name": "Alpine Peak Ion Hybrid Vest",
+    "description": "Men's hybrid vest. 800-fill down front panel with stretch fleece back for active insulation.",
+    "price": 250.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 85,
+    "brand": "Alpine Peak",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.26,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 25.0,
+      "width": 18.0,
+      "height": 6.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "vest",
+      "hybrid",
+      "down",
+      "mens",
+      "midlayer",
+      "skiing"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 115,
+    "gtin": "0009988776888"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000279",
+    "sku": "AP-W-HYBRID-VEST",
+    "name": "Alpine Peak Ion Hybrid Vest (Womens)",
+    "description": "Women's hybrid vest. 800-fill down front, stretch fleece back. Contoured for a non-bulky fit.",
+    "price": 250.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 90,
+    "brand": "Alpine Peak",
+    "category": "Womens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.23,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 25.0,
+      "width": 18.0,
+      "height": 6.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "vest",
+      "hybrid",
+      "down",
+      "womens",
+      "midlayer",
+      "skiing"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 99,
+    "gtin": "0009988776889"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000280",
+    "sku": "TE-M-TRAIL-RUN-GTX",
+    "name": "Terra Elite Pulse GTX Runner",
+    "description": "Men's Gore-Tex trail running shoe with high-traction outsole and carbon plate for propulsion.",
+    "price": 260.0,
+    "currency": "USD",
+    "salePrice": 220.0,
+    "inStock": true,
+    "stockQuantity": 120,
+    "brand": "Terra Elite",
+    "category": "Mens",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.6,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 20.0,
+      "height": 12.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "shoes",
+      "trail-running",
+      "mens",
+      "gore-tex",
+      "carbon-plate"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 188,
+    "gtin": "0009988776890"
+  }
+]
